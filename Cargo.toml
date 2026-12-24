@@ -1,0 +1,15 @@
+[package]
+name = "otd-rotation-sync"
+version = "0.1.0"
+edition = "2021"
+description = "Keep OpenTabletDriver's display area and tablet area in sync with macOS display rotation and layout"
+license = "MIT"
+repository = "https://github.com/mackenzietsai/otd-rotation-sync"
+readme = "README.md"
+keywords = ["opentabletdriver", "tablet", "macos", "rotation", "pen-display"]
+categories = ["command-line-utilities", "hardware-support"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
